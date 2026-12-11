@@ -1,0 +1,2 @@
+APP_NAME = "core"
+MAX_ITEMS = 100
